@@ -42,6 +42,13 @@ window.LAB_REFLECTIONS = [
     note: ""
   },
   {
+    category: "Quotes of the Week",
+    date: "2026-11-30",
+    quote: "Beyond talent lie all the usual words: discipline, love, luck, but, most of all, endurance.",
+    source: "James Baldwin (American writer and civil rights activist)",
+    note: ""
+  },
+  {
     categories: ["Faith & Gospel", "Quotes of the Week"],
     date: "2026-11-23",
     quote: "The thankful heart will find, in every hour, some heavenly blessings.",

@@ -68,6 +68,13 @@ window.LAB_NEWS = [
   },
   {
     date: "2025-02",
+    tag: "AAAS 2025",
+    text: "Alyssa Ohaegbulam presented her research on genomic signals associated with cellular cyclophosphamide cytotoxicity at the 2025 AAAS Annual Meeting.",
+    image: "assets/images/alyssa_aaas_2025.jpg",
+    imageAlt: "Alyssa Ohaegbulam presenting at the 2025 AAAS Annual Meeting"
+  },
+  {
+    date: "2025-02",
     tag: "Fellowship",
     text: "Malcolm Owusu was selected for the University of Florida University Scholars Program."
   },

@@ -382,7 +382,13 @@
       if (Array.isArray(r.categories)) return r.categories;
       return r.category ? [r.category] : [];
     }
+    const preferredOrder = ["Quotes of the Week", "Lab Culture", "Faith & Gospel"];
     const allCats = [];
+    preferredOrder.forEach(function (c) {
+      if (window.LAB_REFLECTIONS.some(function (r) { return getCats(r).indexOf(c) !== -1; })) {
+        allCats.push(c);
+      }
+    });
     window.LAB_REFLECTIONS.forEach(function (r) {
       getCats(r).forEach(function (c) {
         if (allCats.indexOf(c) === -1) allCats.push(c);
@@ -407,17 +413,20 @@
           return (b.date || "").localeCompare(a.date || "");
         });
       } else if (activeCat === "All") {
-        const faithAndCulture = items.filter(function (r) {
-          const c = getCats(r);
-          return c.indexOf("Faith & Gospel") !== -1 || c.indexOf("Lab Culture") !== -1;
-        });
-        const quotesOnly = items.filter(function (r) {
-          const c = getCats(r);
-          return c.indexOf("Faith & Gospel") === -1 && c.indexOf("Lab Culture") === -1;
+        const quotes = items.filter(function (r) {
+          return getCats(r).indexOf("Quotes of the Week") !== -1;
         }).sort(function (a, b) {
           return (b.date || "").localeCompare(a.date || "");
         });
-        items = faithAndCulture.concat(quotesOnly);
+        const culture = items.filter(function (r) {
+          const c = getCats(r);
+          return c.indexOf("Quotes of the Week") === -1 && c.indexOf("Lab Culture") !== -1;
+        });
+        const faith = items.filter(function (r) {
+          const c = getCats(r);
+          return c.indexOf("Quotes of the Week") === -1 && c.indexOf("Lab Culture") === -1;
+        });
+        items = quotes.concat(culture, faith);
       }
       if (items.length === 0) {
         reflContainer.appendChild(el("p", "section-subtitle", "No matching reflections found."));

@@ -97,7 +97,7 @@ window.LAB_PEOPLE = {
       photo: "assets/images/seyi_olabige.jpg",
       role: "UF Undergraduate Alumna (2020-2023)",
       focus: "",
-      nextPosition: "Psychiatry Medical Scribe at ScribeAmerica"
+      nextPosition: "Clinical Research Assistant in Medical Physics and Artificial Intelligence at Moffitt Cancer Center"
     }
   ]
 };

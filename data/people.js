@@ -32,7 +32,7 @@ window.LAB_PEOPLE = {
     {
       name: "Kathleen H. Streeks, MS",
       initials: "KS",
-      photo: "assets/images/kathleen_streeks.jpg",
+      photo: "assets/images/tcell_placeholder.jpg",
       role: "Lab Manager & Molecular Biology Lead",
       focus: "Leads laboratory operations and molecular biology workflows, developing and optimizing assays to detect and quantify chemoimmunomodulation across experimental models."
     },

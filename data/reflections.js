@@ -42,6 +42,13 @@ window.LAB_REFLECTIONS = [
     note: ""
   },
   {
+    categories: ["Faith & Gospel", "Quotes of the Week"],
+    date: "2026-12-07",
+    quote: "A fool takes no pleasure in understanding, but only in expressing his opinion.",
+    source: "Book of Proverbs (ESV)",
+    note: ""
+  },
+  {
     category: "Quotes of the Week",
     date: "2026-11-30",
     quote: "Beyond talent lie all the usual words: discipline, love, luck, but, most of all, endurance.",

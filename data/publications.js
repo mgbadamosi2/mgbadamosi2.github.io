@@ -2,11 +2,11 @@ window.LAB_PUBLICATIONS = [
   {
     year: 2026,
     topic: "Chemoimmunomodulation",
-    title: "Unsupervised transcriptomic analysis of pre- and post-treatment specimens identifies chemoimmunomodulatory induction trajectories in breast cancer",
+    title: "Unsupervised transcriptomic analysis of paired pre- and post-treatment specimens reveals divergent chemoimmunomodulatory induction trajectories in breast cancer",
     authors: "de Lima IL, Molchan E, Streeks KH, Makarem MS, Coleman KL, Seligson N, Gbadamosi MO",
-    journal: "bioRxiv [Preprint], Accepted",
-    doi: "https://www.biorxiv.org/search/2026.09.24.754178",
-    summary: "Identifies distinct chemoimmunomodulatory induction trajectories across pre- and post-treatment breast cancer specimens."
+    journal: "OncoImmunology. 2026;15(1):2765590",
+    doi: "https://doi.org/10.1080/2162402X.2026.2765590",
+    summary: "Identifies divergent chemoimmunomodulatory induction trajectories across paired pre- and post-treatment breast cancer specimens."
   },
   {
     year: 2026,

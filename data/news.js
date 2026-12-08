@@ -1,5 +1,12 @@
 window.LAB_NEWS = [
   {
+    date: "2026-12",
+    tag: "Publication",
+    text: "Our study on divergent chemoimmunomodulatory induction trajectories in breast cancer (de Lima IL et al.) has been published in OncoImmunology.",
+    linkText: "OncoImmunology",
+    linkUrl: "https://www.tandfonline.com/doi/full/10.1080/2162402X.2026.2765590"
+  },
+  {
     date: "2026-09",
     tag: "Preprint",
     text: "Our bioRxiv preprint identifying chemoimmunomodulatory induction trajectories in breast cancer (de Lima IL et al.) has been accepted."

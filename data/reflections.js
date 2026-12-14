@@ -42,6 +42,13 @@ window.LAB_REFLECTIONS = [
     note: ""
   },
   {
+    category: "Quotes of the Week",
+    date: "2026-12-14",
+    quote: "Do your little bit of good where you are; it's those little bits of good put together that overwhelm the world.",
+    source: "Desmond Tutu (South African bishop and anti-apartheid and human rights activist)",
+    note: ""
+  },
+  {
     categories: ["Faith & Gospel", "Quotes of the Week"],
     date: "2026-12-07",
     quote: "A fool takes no pleasure in understanding, but only in expressing his opinion.",
